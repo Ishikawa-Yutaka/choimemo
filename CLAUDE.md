@@ -80,7 +80,9 @@ Development must respect these quotas:
 
 ## Design Assets
 
-Design files (icons, logos) are located in the `デザイン/` directory.
+Design source files are not kept in this repo; only the exported images the app uses (in `public/`) are.
+- Design files (icons, UI parts, design spec): iCloud Drive `個人アプリ制作/choimemo_デザイン/`
+- Master logo files (logo wordmark, 512px app icon): iCloud Drive `素材ライブラリ/01_ロゴ・アイコン/ロゴ/ちょいメモ/` (the design folder has a Finder alias `ロゴ → 素材ライブラリ` pointing there)
 
 ## Development Notes
 
